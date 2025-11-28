@@ -1,8 +1,9 @@
 export default function App() {
   return (
     <div className="app">
-      <h1>Hello, React!</h1>
-      <p>This is a Vite + React scaffold created in c:\\endsem</p>
+      <h1>Event Calendar (feature-event)</h1>
+      <p>See upcoming events below.</p>
+      <EventCalendar />
     </div>
   )
 }
