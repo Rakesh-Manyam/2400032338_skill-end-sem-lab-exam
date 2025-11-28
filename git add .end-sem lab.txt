@@ -1,0 +1,17 @@
+git add .
+git commit -m "Added Course Registration feature"
+git checkout main
+git checkout -b feature-event
+git add .
+git commit -m "Added Event Calendar feature"
+git checkout main
+git merge feature-course
+git merge feature-event
+CONFLICT (content): Merge conflict in index.html
+<<<<<<< HEAD
+(Main branch changes)
+=======
+(feature-event branch changes)
+>>>>>>> feature-event
+Final merged correct code here
+git commit -m "Resolved merge conflicts and completed final merge"
