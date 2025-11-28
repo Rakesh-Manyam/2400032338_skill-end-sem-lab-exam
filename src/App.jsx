@@ -1,8 +1,11 @@
+import CourseRegistration from './components/CourseRegistration'
+
 export default function App() {
   return (
     <div className="app">
-      <h1>Hello, React!</h1>
-      <p>This is a Vite + React scaffold created in c:\\endsem</p>
+      <h1>Course Registration (feature-course)</h1>
+      <p>Use the course registration panel below.</p>
+      <CourseRegistration />
     </div>
   )
 }
